@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tic-Tac-Toe Game
 
 A simple and clean implementation of the classic **Tic-Tac-Toe** game with turn-based play, win/draw detection, and a replay option.
@@ -12,3 +13,7 @@ A simple and clean implementation of the classic **Tic-Tac-Toe** game with turn-
    ```bash
    git clone [https://github.com/yassen2005/](https://github.com/yassen2005/)<repo-name>.git
    
+=======
+# Tic-Tac-Toe-Game
+A clean and modular Tic-Tac-Toe game with turn-based gameplay, win/draw detection, and replay support.
+>>>>>>> b88fedd364ce1988de7e4e87d4834038d16861f7
